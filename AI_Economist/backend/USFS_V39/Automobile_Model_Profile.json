@@ -1,0 +1,28 @@
+{
+  "name": "Automobile Economics Core 20",
+  "model_ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M10",
+    "M16",
+    "M21",
+    "M22",
+    "M23",
+    "M25",
+    "M26",
+    "M30",
+    "M74",
+    "M32",
+    "M34",
+    "M36",
+    "M42",
+    "M52",
+    "M55",
+    "M56",
+    "M69"
+  ],
+  "adaptive_ensemble": true,
+  "legacy_comparator_retained": true,
+  "logic_policy": "HIGH_OR_MEDIUM economic relevance required for economic mode X candidates; tuning and holdout unchanged; statistical-only mode remains a separate benchmark."
+}

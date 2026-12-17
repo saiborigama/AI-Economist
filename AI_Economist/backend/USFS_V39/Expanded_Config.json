@@ -1,0 +1,80 @@
+{
+  "version": "3.0-expanded-pilot",
+  "default_horizon": 3,
+  "maximum_horizon": 12,
+  "minimum_origin_index": 35,
+  "tuning_origins_max": 22,
+  "tuning_origins_min": 6,
+  "evaluation_origins": 8,
+  "predictor_availability_lag_months": 1,
+  "max_predictors": 15,
+  "ridge_alphas": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "elastic_alphas": [
+    0.01,
+    0.1
+  ],
+  "elastic_l1_ratio": 0.5,
+  "xgb_depths": [
+    2,
+    3
+  ],
+  "xgb_estimators": 100,
+  "seed": 42,
+  "threads": 1,
+  "tie_wape_percentage_points": 1e-08,
+  "max_reproducibility_deviation_pct": 5,
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "openpyxl": "3.1.5",
+    "threadpoolctl": "3.6.0",
+    "statsmodels": "0.14.6",
+    "xgboost": "3.1.3"
+  },
+  "default_selection": "THEME",
+  "selection_modes": [
+    "THEME",
+    "PEARSON",
+    "SPEARMAN",
+    "MUTUAL_INFO",
+    "LASSO",
+    "ELASTIC",
+    "LAG_CORR",
+    "FIXED15",
+    "ALL",
+    "NONE",
+    "FORWARD",
+    "BACKWARD",
+    "RFE",
+    "RF_IMPORTANCE",
+    "XGB_IMPORTANCE",
+    "PERMUTATION"
+  ],
+  "max_compact_predictors": 3,
+  "max_ardl_predictors": 2,
+  "max_all_predictors": 100,
+  "ridge_alpha": 100,
+  "ridge_annual_log_alpha": 1000,
+  "lag_correlation_months": [
+    1,
+    2,
+    3
+  ],
+  "minimum_fit_rows": 18,
+  "minimum_obs_per_parameter": 5,
+  "minimum_holdout_relative_improvement_pct": 0.0,
+  "optional_packages": {
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.8"
+  },
+  "conditional_advanced_models": "Deferred models not executable; Prophet disabled until exact version approved.",
+  "approved_for_production": false
+}

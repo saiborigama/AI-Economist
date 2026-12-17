@@ -1,0 +1,22 @@
+{
+  "policy": "AUTOMOBILE_LOGIC_GATE_2",
+  "model": "gemini-3.5-flash-lite",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+  "batch_size": 10,
+  "timeout_seconds": 45,
+  "guidance": "In economic mode, a candidate using X must draw its fixed common set only from HIGH or MEDIUM economically relevant columns in the complete metadata assessment. The existing statistical tuning, future-X validation and holdout gates remain mandatory. Direction and lag are hypotheses. A Y-only fallback remains eligible.",
+  "no_key_or_error": "Economic mode uses the Y-only eligible baseline if a complete logical assessment is unavailable; the separate historical/statistical mode may test statistical X relationships and labels them accordingly.",
+  "cache": "One latest complete assessment and at most one pending batch record per target. Match target, metadata, schema, prompt and rules fingerprint. Partial results never guide forecasts. Explicit refresh starts a new assessment or resumes matching pending refresh.",
+  "data_sent": "Target metadata, variable names and metadata only. No workbook numeric observations, sales, credentials or forecasts.",
+  "production_approved": false,
+  "provider": "GEMINI",
+  "transport_revision": "GEMINI_REST_2",
+  "fallback_models": [
+    "gemini-3.8-flash"
+  ],
+  "retry_delays_seconds": [
+    2,
+    4,
+    8
+  ]
+}

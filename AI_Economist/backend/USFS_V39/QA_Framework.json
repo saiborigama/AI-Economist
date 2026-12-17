@@ -1,0 +1,20 @@
+{
+  "status": "PROVISIONAL",
+  "execution": "PASS_EXECUTION_PILOT, exact approved engine/config hashes, exact runtime versions, same workbook hash, all selected model evaluations and final fits complete",
+  "repeatability": {
+    "ideal_pct": 0,
+    "maximum_reference_relative_pct": 5,
+    "apply_to": "each month and sum of rounded monthly units",
+    "zero_reference": "exact zero required",
+    "missing_run": "FAIL",
+    "strict_target": "exact model identity and raw numerical equivalence within 0.01 units; any unexplained difference investigated even if below 5%"
+  },
+  "accuracy": {
+    "primary": "tuning WAPE",
+    "evaluation": "selected model versus best eligible of three benchmarks",
+    "later_benchmark_gate": "selected WAPE <= best benchmark WAPE plus configured tie tolerance",
+    "production_gate": "new untouched prospective evaluation, adequate cross-vehicle and independent chat/account trials, approved acceptance protocol"
+  },
+  "research": "excluded",
+  "release": "not approved"
+}

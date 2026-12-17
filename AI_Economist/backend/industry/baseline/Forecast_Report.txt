@@ -1,0 +1,35 @@
+USFS | Statistical baseline pilot (V3.7 core)
+Target: Activa
+Geography: UNKNOWN
+Sales definition: UNKNOWN (retail/wholesale/registrations not confirmed)
+Model: ADAPTIVE|SIMPLE_AVERAGE
+Selected approach: Y_ONLY
+Promotion: PROMOTED_ENSEMBLE_PILOT
+Holdout WAPE: 13.339006844258362%
+Common X variables (0): NONE - Y-only model
+
+2026-11: 281,875 units
+2026-12: 204,082 units
+2027-01: 264,718 units
+Total: 750,675
+
+Metadata: UNCONFIRMED
+No industry adjustment; no production approval.
+
+Future-X challenger: NO_QUALIFIED_SAME_MONTH_CHALLENGER
+Approach comparison (tuning WAPE; holdout only for preselected contenders):
+Y_ONLY: 13.172106714362545%
+HISTORICAL_X: NO_QUALIFIED_CANDIDATE
+FORECASTED_X: NO_QUALIFIED_CANDIDATE
+
+Adaptive selection: SIMPLE_AVERAGE | PROMOTED_ENSEMBLE_PILOT
+Members: M56|LGB|NONE (0.3333), M52|RF|NONE (0.3333), LEGACY|ETS_ADD (0.3333)
+
+Execution mode: QUALIFICATION
+Qualification month: 2026-10
+Historical holdout metrics refer to qualification period.
+Reason: First qualification or explicit requalification
+
+USFS V3.9 economic intelligence: DISABLED
+Logical guidance proposes extra candidates; statistical validation decides.
+Logical relationships are hypotheses, not proven causal effects. No production approval.

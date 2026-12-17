@@ -1,0 +1,34 @@
+{
+  "Universal_Forecasting_Engine.py": {
+    "sha256": "8e63b1bdf5c1e8950115cdee63edd163f8140120bbca586b6a1221d944904dd9",
+    "bytes": 22053
+  },
+  "Universal_Config.json": {
+    "sha256": "6355b1ecba7df349a2abbf3c88c193a40365f91af0a41b79c46553d734f44bfd",
+    "bytes": 711
+  },
+  "Master_Forecasting_Prompt.txt": {
+    "sha256": "ca2b490599c794386e60ab2bd0a512e95add22d607672a262bee4948eeb4b49a",
+    "bytes": 1700
+  },
+  "requirements.txt": {
+    "sha256": "40bd371467e6564070fef9224ee63a39e676954b210762e6d968eb5b0450752d",
+    "bytes": 133
+  },
+  "QA_Framework.json": {
+    "sha256": "d2bfa4e7e3bfb6b9b47441af22bc2545db29afb1e3754f509b3749c71ab748e1",
+    "bytes": 1011
+  },
+  "Checkpoint_Run.py": {
+    "sha256": "a01d58b39512458b8bc19f5abb53c3aabe73b9eafdf87ea17f12e15c3d33c06e",
+    "bytes": 8267
+  },
+  "Integrated_X_Gate.py": {
+    "sha256": "8fa710d22e55b4fb114889a90f01a278405f9e382b46f0a844f87e6b971a7c2d",
+    "bytes": 13188
+  },
+  "Progressive_Search.py": {
+    "sha256": "584340330af80cd67415054c770e853eb744f719f76ece7b1546d10a4a90a22a",
+    "bytes": 2172
+  }
+}

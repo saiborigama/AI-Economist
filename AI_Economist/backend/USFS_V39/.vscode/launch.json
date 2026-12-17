@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"USFS V3.9: Enter forecast prompt","type":"debugpy","request":"launch","program":"${workspaceFolder}/V38_Forecast.py","console":"integratedTerminal","cwd":"${workspaceFolder}"}]}

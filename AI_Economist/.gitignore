@@ -1,0 +1,10 @@
+frontend/node_modules/
+frontend/dist/
+backend/USFS_V39/.venv/
+backend/workspace/
+__pycache__/
+*.pyc
+.env
+.env.*
+backend/USFS_V39/venv/
+*.bak

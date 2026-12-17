@@ -1,0 +1,21 @@
+{
+  "original_prompt": "Forecast Activa sales for the next 3 months",
+  "category": "Activa",
+  "geography": "UNKNOWN",
+  "sales_definition": "UNKNOWN (retail/wholesale/registrations not confirmed)",
+  "sales_unit": "units (engine assumption; verify)",
+  "frequency": "Monthly (workbook)",
+  "history_start": "2021-01",
+  "history_end": "2026-10",
+  "forecast_months": [
+    "2026-11",
+    "2026-12",
+    "2027-01"
+  ],
+  "horizon_months": 3,
+  "workbook_sha256": "ae231101a0dcfe4f4c497f877c0d472860f3e5020852e21253badd561d6074a1",
+  "metadata_status": "UNCONFIRMED",
+  "data_dictionary_sha256": "10382ad820e1737e1edaad6e8171355ad230595fb5be2243c223528afe9b6975",
+  "target_definitions_sha256": "6838926dd34b5e035e191f89b831f6b4a423a7ada706a47fe4649820c19e10a5",
+  "vintage_status": "UNKNOWN; historical revised data may differ from point-in-time data"
+}

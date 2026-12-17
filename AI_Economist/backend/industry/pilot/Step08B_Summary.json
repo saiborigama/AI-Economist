@@ -1,0 +1,62 @@
+{
+  "status": "PASS_EXPERIMENTAL_REVISION",
+  "version": "8B.1",
+  "input_hashes": {
+    "review": "75a856fb327bc744c576c9254e474cf90a7b8b68d0f48bb9d405bb2a5af1d404",
+    "groups": "a945a2eadbcf0f3c90556d7e17aa4a828000726e3c84dc286f8580c52a81d0d7",
+    "evidence": "4a3b821fd72dc254852f91f084dcd0a234db6492677447b07471a321d5211cf9",
+    "assessments": "b86ae322f582f6bd32bce2d863cd83b25a9bd8986d000dd19e38a6bc0d8d66b2",
+    "approval": "20853bfbe26ab5fa5a2e0ca539fa4079c87f1aeb26954a80f2538d87f4928ae3",
+    "assessment_summary": "6dd8212e6c42100a550d103ea65499df56f29a0a8556da8db1e13f0f2a0a096e",
+    "step08_summary": "e47e7df06add0ba1ee8e6e0b3771838ac4057c4671dfa5f9d7b106cf3aebe53a",
+    "Baseline_Handoff.json": "0bdba39da9d7b545794959478463e04ba495476cd63e011a42aa824e18501db3",
+    "Forecast_Report.json": "5a31f317b724098b3a53544365b2a6ba048c8dfd8862cf105aa05c00eb6457a0",
+    "Historical_Used_Data.csv": "f6e320a46af406688087e50fbfb609994988a4b0822596619063357d43487906"
+  },
+  "config_sha256": "4596c373a88bed80ef388e17ad5e5b85229c560171b3a60ece0580747fb00703",
+  "assessment_records_reused": 40,
+  "event_groups_reviewed": 35,
+  "quantified_scenario_groups": 1,
+  "qualitative_only_groups": 34,
+  "new_api_calls": 0,
+  "historical_actuals_count": 70,
+  "market_proxy": {
+    "prior_ev_estimated": 205366.85288640595,
+    "non_electric_current": 3982430,
+    "non_electric_prior_estimated": 3955256.147113594,
+    "non_electric_growth_pct": 0.6870314304735099,
+    "november_prior_activa_units": 262689,
+    "november_proxy_units_unrounded": 264493.7559943966,
+    "november_proxy_gap_pct": -6.166294990901442
+  },
+  "assumptions": {
+    "transfer_weights": [
+      "0",
+      "0.20",
+      "0.40"
+    ],
+    "central_transfer_weight": "0.20",
+    "persistence": {
+      "2026-11": "1",
+      "2026-12": "0.50",
+      "2027-01": "0.25"
+    },
+    "max_absolute_revision_pct": "5",
+    "provenance": "Developer-selected experimental scenario parameters, not measured elasticities, not Gemini-estimated, not user-approved calibration."
+  },
+  "baseline_total_units": 750675,
+  "experimental_revised_total_units": 745125,
+  "baseline_modified": false,
+  "accuracy_improvement": "NOT_ESTABLISHED",
+  "production_approved": false,
+  "limitations": [
+    "Only 40 of 1,719 preliminarily eligible candidates assessed; 1,679 plus supplementary matches remain.",
+    "FADA figures are from supplied reports; independent correctness not verified.",
+    "Festive-window non-electric 2W registrations are not monthly Activa sales; geography, vintage and retail/wholesale definitions unconfirmed.",
+    "Transfer weights, cap and persistence are experimental developer assumptions, not fitted or Gemini-estimated.",
+    "No additional X sensitivity estimated; baseline Y-only. No new API calls; prior Gemini classifications reused.",
+    "Scenario ranges vary only transfer weight; not statistical prediction intervals. Other unquantified risks may move sales outside range.",
+    "Original October-origin forecast unchanged. November nowcast uses later industry information; cannot be scored as October-origin forecast.",
+    "No demonstrated accuracy improvement, no production approval; only standalone Activa pilot."
+  ]
+}

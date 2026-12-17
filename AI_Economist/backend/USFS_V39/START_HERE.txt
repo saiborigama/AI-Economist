@@ -1,0 +1,17 @@
+USFS V3.9 - Adaptive baseline pilot
+1. Extract in a new directory; open USFS_V39 in VS Code.
+2. Run: powershell -ExecutionPolicy Bypass -File .\setup_windows.ps1
+3. Set GEMINI_API_KEY in the current PowerShell session (README).
+4. Run: .\Test_Gemini.bat
+5. Run: .\Assess_Economic_Logic.bat
+   Enter: Forecast Passenger Vehicles sales for the next 3 months (change 3 to any horizon from 1 to 12)
+   If interrupted or unavailable, repeat step 5 to resume validated batches.
+6. When LIVE/CACHED and 93 assessments, run: .\Run_Cached_Logic.bat --requalify
+   Enter the SAME category prompt. No network call in step 6.
+7. Results: results\Passenger_Vehicles; logic: Economic_Assessments\Passenger_Vehicles.json
+8. Other categories: repeat independently. No sharing of category-specific assessments.
+9. Failure_Logs stores the latest qualification error evidence per target.
+   Statistical-only mode: .\Run_Statistical_Only.bat --requalify
+No production approval. See README for detailed rules and limitations.
+
+New: All_Model_Comparison.csv, Eligible_Model_Forecasts.csv, Ensemble_Comparison.csv, Model_Weights.csv and Baseline_Handoff.json. Only Forecast_Months.csv is the final baseline. No industry adjustments.

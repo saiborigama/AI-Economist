@@ -1,0 +1,636 @@
+[
+  {
+    "group_id": "b1d3358885f18182c9c61d153cdbc32a",
+    "member_ids": [
+      "b1d3358885f18182c9c61d153cdbc32a",
+      "bf8f9ae910168721a70ab67e64759a60"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "b1d3358885f18182c9c61d153cdbc32a",
+        "disposition": "EXPIRED_LOCAL",
+        "target_direction": "POSITIVE_LOCAL_ONLY",
+        "reason": "Local November offer expired; no incremental units or national exposure."
+      },
+      {
+        "id": "bf8f9ae910168721a70ab67e64759a60",
+        "disposition": "EXPIRED_LOCAL",
+        "target_direction": "POSITIVE_LOCAL_ONLY",
+        "reason": "Same campaign as record 1; no separate increment."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "fe7da8c494604f18c35d5a1d4896d181",
+    "member_ids": [
+      "fe7da8c494604f18c35d5a1d4896d181"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "fe7da8c494604f18c35d5a1d4896d181",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Honda electric launch could substitute or expand demand; selected cities, no Activa conversion."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "26aea953ee567e90113b134c599e401d",
+    "member_ids": [
+      "26aea953ee567e90113b134c599e401d",
+      "0d7455a5172dee081313cb4677d38f4c"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "26aea953ee567e90113b134c599e401d",
+        "disposition": "CONTEXT_ONLY",
+        "target_direction": "UNKNOWN",
+        "reason": "Cumulative competitor production milestone is not a current Activa sales shock."
+      },
+      {
+        "id": "0d7455a5172dee081313cb4677d38f4c",
+        "disposition": "CONTEXT_ONLY",
+        "target_direction": "UNKNOWN",
+        "reason": "Same cumulative Jupiter milestone as record 4."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "6aa98932e83ac85c4194cc1a8fb8d3d8",
+    "member_ids": [
+      "6aa98932e83ac85c4194cc1a8fb8d3d8"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "6aa98932e83ac85c4194cc1a8fb8d3d8",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Competitor trim positioning alone does not quantify substitution."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "90e7316f2d4b5c55da02c642da1889cf",
+    "member_ids": [
+      "90e7316f2d4b5c55da02c642da1889cf"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "90e7316f2d4b5c55da02c642da1889cf",
+        "disposition": "FUTURE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "2030 ambition and discussions are not realised deployment or near-term sales."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0274dcc26187859444774f92cce6659d",
+    "member_ids": [
+      "0274dcc26187859444774f92cce6659d"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0274dcc26187859444774f92cce6659d",
+        "disposition": "SPLIT_REQUIRED",
+        "target_direction": "UNKNOWN",
+        "reason": "Multi-event source list mixes PV price and VinFast plans; no single grounded Activa event."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "065ab5909202c6c5e40ec35369f4d92c",
+    "member_ids": [
+      "065ab5909202c6c5e40ec35369f4d92c"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "065ab5909202c6c5e40ec35369f4d92c",
+        "disposition": "REGIONAL_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Road restriction is corridor-specific; no measured Activa purchase effect."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "1ab65d37a71f1c3de88fc9a6cca1d297",
+    "member_ids": [
+      "1ab65d37a71f1c3de88fc9a6cca1d297"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "1ab65d37a71f1c3de88fc9a6cca1d297",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Distribution strategy could affect competition; realised coverage and switching unknown."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "3dddffa98e2ef7920e23deb8a5f1bb1a",
+    "member_ids": [
+      "3dddffa98e2ef7920e23deb8a5f1bb1a"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "3dddffa98e2ef7920e23deb8a5f1bb1a",
+        "disposition": "COMMENTARY_ONLY",
+        "target_direction": "UNKNOWN",
+        "reason": "Generic replacement commentary; no observed cost change or Activa new-sales effect established."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "7b85b64228b700c756e65f8084476b97",
+    "member_ids": [
+      "7b85b64228b700c756e65f8084476b97"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "7b85b64228b700c756e65f8084476b97",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "Electric SUV debut is not direct scooter demand evidence."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0204b34b1d679f9291c90a4f5f116737",
+    "member_ids": [
+      "0204b34b1d679f9291c90a4f5f116737"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0204b34b1d679f9291c90a4f5f116737",
+        "disposition": "HISTORICAL_CONTEXT",
+        "target_direction": "POSITIVE_SEGMENT_ONLY",
+        "reason": "Past scooter industry growth is not Activa-specific or independent of baseline seasonality."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "02e6072dfb48e89d788f9191026c8900",
+    "member_ids": [
+      "02e6072dfb48e89d788f9191026c8900"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "02e6072dfb48e89d788f9191026c8900",
+        "disposition": "FUTURE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Future EV launch plan in H1 2027, no realised conversion."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "040216ec5167c07e587a7447ed89dcf5",
+    "member_ids": [
+      "040216ec5167c07e587a7447ed89dcf5"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "040216ec5167c07e587a7447ed89dcf5",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "EV waiver may pull forward EV sales, not positive evidence for ICE Activa; state-specific."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0665587657a777e7715b261126f73616",
+    "member_ids": [
+      "0665587657a777e7715b261126f73616"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0665587657a777e7715b261126f73616",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Competitor rural EV access pilot; no conversion or Activa substitution evidence."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "07b8fe0042b4f03fef1cf0d4ce981c6b",
+    "member_ids": [
+      "07b8fe0042b4f03fef1cf0d4ce981c6b"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "07b8fe0042b4f03fef1cf0d4ce981c6b",
+        "disposition": "SUPPLY_CONTEXT",
+        "target_direction": "UNKNOWN",
+        "reason": "Supplier programmes and shipments are not Activa demand or supply evidence."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0b4122e67406e3813052e4532957ebac",
+    "member_ids": [
+      "0b4122e67406e3813052e4532957ebac"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0b4122e67406e3813052e4532957ebac",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Competitor launch with no measured Activa substitution."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0cab72a1aae1d9e7c14728f39d3695f1",
+    "member_ids": [
+      "0cab72a1aae1d9e7c14728f39d3695f1"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0cab72a1aae1d9e7c14728f39d3695f1",
+        "disposition": "SUPPLY_CONTEXT",
+        "target_direction": "UNKNOWN",
+        "reason": "Component capacity programmes do not establish Activa volume effect."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0e7f0493101fcd8f8c96f1cde3501444",
+    "member_ids": [
+      "0e7f0493101fcd8f8c96f1cde3501444"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0e7f0493101fcd8f8c96f1cde3501444",
+        "disposition": "CALENDAR_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Holiday/wedding dates alone do not establish incremental demand beyond seasonality."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "0facdd2d444975659e9faca3932b3298",
+    "member_ids": [
+      "0facdd2d444975659e9faca3932b3298",
+      "1e478ee2ff0454cfdb3e69e916f7d026"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "0facdd2d444975659e9faca3932b3298",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Competitor September supply constraint; Activa substitution not demonstrated."
+      },
+      {
+        "id": "1e478ee2ff0454cfdb3e69e916f7d026",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Same September Chetak supply constraint as 21; distribution detail retained."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "158b8a79216bbfee0e5d157159cd204a",
+    "member_ids": [
+      "158b8a79216bbfee0e5d157159cd204a"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "158b8a79216bbfee0e5d157159cd204a",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "Battery development without direct target link."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "18689e77630f6264bbdb934ca553aa17",
+    "member_ids": [
+      "18689e77630f6264bbdb934ca553aa17"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "18689e77630f6264bbdb934ca553aa17",
+        "disposition": "FUTURE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Competitor capacity approval is not realised production or Activa switching."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "18c20b0c5e050994e9fa895c3938599a",
+    "member_ids": [
+      "18c20b0c5e050994e9fa895c3938599a"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "18c20b0c5e050994e9fa895c3938599a",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "Delhi EV incentive administration; no target-specific quantified effect."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "1966ea699634717527c135bd21c05ea7",
+    "member_ids": [
+      "1966ea699634717527c135bd21c05ea7",
+      "266e4603269004df48cb67eab3c1c2a3",
+      "337dc54b08c37fcb90ce03138f9cba87"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "1966ea699634717527c135bd21c05ea7",
+        "disposition": "HISTORICAL_CONTEXT",
+        "target_direction": "POSITIVE_SEGMENT_ONLY",
+        "reason": "Festive retail aggregate, not Activa dispatches; same release as 31 and 39."
+      },
+      {
+        "id": "266e4603269004df48cb67eab3c1c2a3",
+        "disposition": "HISTORICAL_CONTEXT",
+        "target_direction": "POSITIVE_SEGMENT_ONLY",
+        "reason": "Same FADA festive release as 25 and 39; EV/non-EV split retained."
+      },
+      {
+        "id": "337dc54b08c37fcb90ce03138f9cba87",
+        "disposition": "HISTORICAL_CONTEXT",
+        "target_direction": "POSITIVE_SEGMENT_ONLY",
+        "reason": "Same FADA festive release as 25 and 31."
+      }
+    ],
+    "treatment": "SINGLE_MARKET_PROXY_SCENARIO",
+    "reason": "Combined conventional 2W festive growth proxy; counted once, not an Activa actual.",
+    "numerical_evidence_ids": [
+      "1966ea699634717527c135bd21c05ea7",
+      "266e4603269004df48cb67eab3c1c2a3",
+      "337dc54b08c37fcb90ce03138f9cba87"
+    ]
+  },
+  {
+    "group_id": "1bfa69da1bc00e5a01867a28087f7ab3",
+    "member_ids": [
+      "1bfa69da1bc00e5a01867a28087f7ab3"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "1bfa69da1bc00e5a01867a28087f7ab3",
+        "disposition": "HISTORICAL_CONTEXT",
+        "target_direction": "UNKNOWN",
+        "reason": "Honda brand share does not isolate Activa; same release family as 27 but separate metric."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "1cda05a7b906f35d1221f428242dbe00",
+    "member_ids": [
+      "1cda05a7b906f35d1221f428242dbe00"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "1cda05a7b906f35d1221f428242dbe00",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Rising annual EV share may imply competition, not an Activa-positive signal; separate metric from 26."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "20be44391a4ccb73f02e9dc3f77f9940",
+    "member_ids": [
+      "20be44391a4ccb73f02e9dc3f77f9940"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "20be44391a4ccb73f02e9dc3f77f9940",
+        "disposition": "EXPIRED_COMPETITOR_OFFER",
+        "target_direction": "UNKNOWN",
+        "reason": "Ather November offer expired; competitor discount is not Activa financing benefit."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "264450467ab8a88276c21a381449065e",
+    "member_ids": [
+      "264450467ab8a88276c21a381449065e"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "264450467ab8a88276c21a381449065e",
+        "disposition": "MACRO_WATCH",
+        "target_direction": "POTENTIAL_POSITIVE",
+        "reason": "Rural employment supports a plausible mechanism; earnings and Activa conversion not observed."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "2729bd55318e38ab221e105514e7dd14",
+    "member_ids": [
+      "2729bd55318e38ab221e105514e7dd14"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "2729bd55318e38ab221e105514e7dd14",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "Pune bike-taxi enforcement with no target linkage."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "27752ced47f50151845c08d44d71a348",
+    "member_ids": [
+      "27752ced47f50151845c08d44d71a348"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "27752ced47f50151845c08d44d71a348",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "Premium performance two-wheelers; no target linkage established."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "2a705152b06a9773e96c1d8c4ecb5136",
+    "member_ids": [
+      "2a705152b06a9773e96c1d8c4ecb5136"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "2a705152b06a9773e96c1d8c4ecb5136",
+        "disposition": "CALENDAR_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Pongal dates alone cannot measure demand uplift above seasonal baseline."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "2a9e57c3ac6a5edffe01e396ea045b6a",
+    "member_ids": [
+      "2a9e57c3ac6a5edffe01e396ea045b6a"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "2a9e57c3ac6a5edffe01e396ea045b6a",
+        "disposition": "POLICY_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "PUC change not demonstrated to affect Activa new sales; avoid assuming no possible effect."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "2c377db88e9059abe4a3202e0189d29e",
+    "member_ids": [
+      "2c377db88e9059abe4a3202e0189d29e"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "2c377db88e9059abe4a3202e0189d29e",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "European TVS X specification/approval not Indian Activa demand."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "2cbacee5f93241dffe820b1d8d6fc41b",
+    "member_ids": [
+      "2cbacee5f93241dffe820b1d8d6fc41b"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "2cbacee5f93241dffe820b1d8d6fc41b",
+        "disposition": "COMPETITIVE_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Premium EV entry with no measured target substitution."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "31735d6622edbdd1e01dc35247e34dc1",
+    "member_ids": [
+      "31735d6622edbdd1e01dc35247e34dc1"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "31735d6622edbdd1e01dc35247e34dc1",
+        "disposition": "REGIONAL_WATCH",
+        "target_direction": "UNKNOWN",
+        "reason": "Delhi restrictions on older outside-registered vehicles; replacement conversion not established."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  },
+  {
+    "group_id": "33d7e1eeb3f0e477e0eb9b34348f36ce",
+    "member_ids": [
+      "33d7e1eeb3f0e477e0eb9b34348f36ce"
+    ],
+    "reviewed_implications": [
+      {
+        "id": "33d7e1eeb3f0e477e0eb9b34348f36ce",
+        "disposition": "OUT_OF_SCOPE",
+        "target_direction": "NEUTRAL",
+        "reason": "European VIDA operations not Indian Activa demand."
+      }
+    ],
+    "treatment": "QUALITATIVE_ONLY_NO_SEPARATE_INCREMENT",
+    "reason": "No separately established incremental Activa sales magnitude; avoid double counting, expired or unrelated events and seasonality.",
+    "numerical_evidence_ids": []
+  }
+]

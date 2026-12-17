@@ -1,0 +1,84 @@
+{
+  "schema": "USFS_INDUSTRY_REVISION_HANDOFF_1",
+  "version": "8B.1",
+  "status": "EXPERIMENTAL_SCENARIO_NOT_VALIDATED",
+  "target": "Activa",
+  "as_of": "2026-12-15",
+  "baseline_origin": "2026-10-31",
+  "actuals_through": "2026-10",
+  "baseline_handoff_sha256": "0bdba39da9d7b545794959478463e04ba495476cd63e011a42aa824e18501db3",
+  "baseline_workbook_sha256_reported": "ae231101a0dcfe4f4c497f877c0d472860f3e5020852e21253badd561d6074a1",
+  "baseline_model": "ADAPTIVE|SIMPLE_AVERAGE",
+  "baseline_total_units": 750675,
+  "baseline_holdout_metrics": {
+    "cases": 24,
+    "WAPE_pct": 13.339006844258362,
+    "MAPE_pct": 12.509670915999846,
+    "MAPE_cases": 24,
+    "MAE_units": 33582.84498097622,
+    "RMSE_units": 43787.76100388365,
+    "bias_units": -23921.537244548992
+  },
+  "experimental_revised_total_units": 745125,
+  "experimental_revision_units": -5550,
+  "months": [
+    {
+      "month": "2026-11",
+      "baseline_units": 281875,
+      "adjustment_pct_unrounded": -1.2332589981802886,
+      "adjustment_units": -3476,
+      "revised_units": 278399,
+      "persistence": 1.0,
+      "cap_applied": false,
+      "period_type": "NOWCAST_ACTUAL_UNAVAILABLE",
+      "scenario_low_units": 274923,
+      "scenario_high_units": 281875
+    },
+    {
+      "month": "2026-12",
+      "baseline_units": 204082,
+      "adjustment_pct_unrounded": -0.6166294990901443,
+      "adjustment_units": -1258,
+      "revised_units": 202824,
+      "persistence": 0.5,
+      "cap_applied": false,
+      "period_type": "REVISED_FORECAST",
+      "scenario_low_units": 201565,
+      "scenario_high_units": 204082
+    },
+    {
+      "month": "2027-01",
+      "baseline_units": 264718,
+      "adjustment_pct_unrounded": -0.30831474954507215,
+      "adjustment_units": -816,
+      "revised_units": 263902,
+      "persistence": 0.25,
+      "cap_applied": false,
+      "period_type": "REVISED_FORECAST",
+      "scenario_low_units": 263086,
+      "scenario_high_units": 264718
+    }
+  ],
+  "scenario_total_low_units": 739574,
+  "scenario_total_high_units": 750675,
+  "industry_revision_is_scenario": true,
+  "promote_as_final_forecast": false,
+  "production_approved": false,
+  "accuracy_improvement": "NOT_ESTABLISHED",
+  "evidence_group_id": "1966ea699634717527c135bd21c05ea7",
+  "evidence_ids": [
+    "1966ea699634717527c135bd21c05ea7",
+    "266e4603269004df48cb67eab3c1c2a3",
+    "337dc54b08c37fcb90ce03138f9cba87"
+  ],
+  "limitations": [
+    "Only 40 of 1,719 preliminarily eligible candidates assessed; 1,679 plus supplementary matches remain.",
+    "FADA figures are from supplied reports; independent correctness not verified.",
+    "Festive-window non-electric 2W registrations are not monthly Activa sales; geography, vintage and retail/wholesale definitions unconfirmed.",
+    "Transfer weights, cap and persistence are experimental developer assumptions, not fitted or Gemini-estimated.",
+    "No additional X sensitivity estimated; baseline Y-only. No new API calls; prior Gemini classifications reused.",
+    "Scenario ranges vary only transfer weight; not statistical prediction intervals. Other unquantified risks may move sales outside range.",
+    "Original October-origin forecast unchanged. November nowcast uses later industry information; cannot be scored as October-origin forecast.",
+    "No demonstrated accuracy improvement, no production approval; only standalone Activa pilot."
+  ]
+}

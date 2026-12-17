@@ -1,0 +1,144 @@
+{
+  "proxy_input": {
+    "group_id": "1966ea699634717527c135bd21c05ea7",
+    "record_ids": [
+      "1966ea699634717527c135bd21c05ea7",
+      "266e4603269004df48cb67eab3c1c2a3",
+      "337dc54b08c37fcb90ce03138f9cba87"
+    ],
+    "total_current": 4313276,
+    "total_prior": 4160623,
+    "ev_current": 330846,
+    "ev_yoy_pct": "61.10",
+    "window": "2026-10-11 to 2026-11-21",
+    "reported_release": "2026-11-23"
+  },
+  "market_proxy": {
+    "prior_ev_estimated": 205366.85288640595,
+    "non_electric_current": 3982430,
+    "non_electric_prior_estimated": 3955256.147113594,
+    "non_electric_growth_pct": 0.6870314304735099,
+    "november_prior_activa_units": 262689,
+    "november_proxy_units_unrounded": 264493.7559943966,
+    "november_proxy_gap_pct": -6.166294990901442
+  },
+  "assumptions": {
+    "transfer_weights": [
+      "0",
+      "0.20",
+      "0.40"
+    ],
+    "central_transfer_weight": "0.20",
+    "persistence": {
+      "2026-11": "1",
+      "2026-12": "0.50",
+      "2027-01": "0.25"
+    },
+    "max_absolute_revision_pct": "5",
+    "provenance": "Developer-selected experimental scenario parameters, not measured elasticities, not Gemini-estimated, not user-approved calibration."
+  },
+  "scenarios": [
+    {
+      "transfer_weight": 0.0,
+      "is_central": false,
+      "months": [
+        {
+          "month": "2026-11",
+          "baseline_units": 281875,
+          "adjustment_pct_unrounded": -0.0,
+          "adjustment_units": 0,
+          "revised_units": 281875,
+          "persistence": 1.0,
+          "cap_applied": false
+        },
+        {
+          "month": "2026-12",
+          "baseline_units": 204082,
+          "adjustment_pct_unrounded": -0.0,
+          "adjustment_units": 0,
+          "revised_units": 204082,
+          "persistence": 0.5,
+          "cap_applied": false
+        },
+        {
+          "month": "2027-01",
+          "baseline_units": 264718,
+          "adjustment_pct_unrounded": -0.0,
+          "adjustment_units": 0,
+          "revised_units": 264718,
+          "persistence": 0.25,
+          "cap_applied": false
+        }
+      ],
+      "total_units": 750675
+    },
+    {
+      "transfer_weight": 0.2,
+      "is_central": true,
+      "months": [
+        {
+          "month": "2026-11",
+          "baseline_units": 281875,
+          "adjustment_pct_unrounded": -1.2332589981802886,
+          "adjustment_units": -3476,
+          "revised_units": 278399,
+          "persistence": 1.0,
+          "cap_applied": false
+        },
+        {
+          "month": "2026-12",
+          "baseline_units": 204082,
+          "adjustment_pct_unrounded": -0.6166294990901443,
+          "adjustment_units": -1258,
+          "revised_units": 202824,
+          "persistence": 0.5,
+          "cap_applied": false
+        },
+        {
+          "month": "2027-01",
+          "baseline_units": 264718,
+          "adjustment_pct_unrounded": -0.30831474954507215,
+          "adjustment_units": -816,
+          "revised_units": 263902,
+          "persistence": 0.25,
+          "cap_applied": false
+        }
+      ],
+      "total_units": 745125
+    },
+    {
+      "transfer_weight": 0.4,
+      "is_central": false,
+      "months": [
+        {
+          "month": "2026-11",
+          "baseline_units": 281875,
+          "adjustment_pct_unrounded": -2.4665179963605772,
+          "adjustment_units": -6952,
+          "revised_units": 274923,
+          "persistence": 1.0,
+          "cap_applied": false
+        },
+        {
+          "month": "2026-12",
+          "baseline_units": 204082,
+          "adjustment_pct_unrounded": -1.2332589981802886,
+          "adjustment_units": -2517,
+          "revised_units": 201565,
+          "persistence": 0.5,
+          "cap_applied": false
+        },
+        {
+          "month": "2027-01",
+          "baseline_units": 264718,
+          "adjustment_pct_unrounded": -0.6166294990901443,
+          "adjustment_units": -1632,
+          "revised_units": 263086,
+          "persistence": 0.25,
+          "cap_applied": false
+        }
+      ],
+      "total_units": 739574
+    }
+  ]
+}

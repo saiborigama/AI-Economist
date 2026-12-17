@@ -1,0 +1,158 @@
+{
+  "theme_priority": [
+    "Vehicle demand",
+    "Household income",
+    "Consumption",
+    "Finance and credit",
+    "Fuel and ownership",
+    "Rural economy",
+    "Confidence",
+    "Employment",
+    "Industrial activity",
+    "Inflation",
+    "Government and policy",
+    "Purchase calendar",
+    "Financial conditions",
+    "Trade and external",
+    "Mobility and transport"
+  ],
+  "themes": {
+    "Vehicle demand": [
+      "Two_wheelers_registered",
+      "Tw's",
+      "Cars_registered",
+      "Pv's",
+      "Registrations_of_total_vehicles"
+    ],
+    "Household income": [
+      "Farmer",
+      "Labour",
+      "Salaried",
+      "Self Employed",
+      "MNEREGA_HHs_Benefitted"
+    ],
+    "Consumption": [
+      "Consumer_Durables",
+      "Consumer_Non_Durables",
+      "PFCE_Rs(Mns)",
+      "Digital_Payments_value"
+    ],
+    "Finance and credit": [
+      "TW_Auto loans (Crs)",
+      "Credit_Growth",
+      "Non_food_credit",
+      "Deposits_of_commercial_banks",
+      "1. Bank Deposits",
+      "M3",
+      "Insurance_Premiums_paid"
+    ],
+    "Fuel and ownership": [
+      "Petrol prices",
+      "Petrol Consumption",
+      "Price of diesel",
+      "Cost of Ownership"
+    ],
+    "Rural economy": [
+      "Tractor_Sales",
+      "Rainfall",
+      "Rainfall dev data",
+      "Rervior_levels",
+      "value of crop arrivals",
+      "Fertiliser_consumption"
+    ],
+    "Confidence": [
+      "CMIE_Sentiments",
+      "CMIE_Unemployment"
+    ],
+    "Employment": [
+      "Naukri_Job_Speak_Index",
+      "Net_payroll_additions_EPFO"
+    ],
+    "Industrial activity": [
+      "IIP",
+      "PMI_Manf",
+      "PMI_Services",
+      "Steel_prodn",
+      "Cement_Prodn",
+      "Electricity_Production",
+      "Coal_Prodn",
+      "Crude_Oil_prodn",
+      "Natural_Gas_Prodn",
+      "infra Index"
+    ],
+    "Inflation": [
+      "CPI",
+      "CPI Food",
+      "WPI",
+      "Global commodity prices"
+    ],
+    "Government and policy": [
+      "Govt_Expenditure",
+      "Government_Expenditure",
+      "GST_Collections",
+      "Public_Protest_Index",
+      "Policy_Uncertainity",
+      "Policy/Shocks(GDP, Demonetization, Covid)"
+    ],
+    "Purchase calendar": [
+      "Vehicle Purchase Days"
+    ],
+    "Financial conditions": [
+      "MIBOR",
+      "T-bills",
+      "Yields on corporate bond",
+      "NSE_Nifty",
+      "BSE_Senxex",
+      "AUM_of_Mutual_funds",
+      "5. Mutual funds",
+      "Equity",
+      "Debt",
+      "Commercial Paper",
+      "Certificates of Deposit",
+      "Gold_Prices",
+      "2.1 Gold (per 10gm)",
+      "2.2 Silver (per kg)",
+      "2.3 Platinum (Oz)",
+      "2. Life Insurance Funds",
+      "3.1 Savings Deposits and Certificates",
+      "3.2 Public Provident Funds",
+      "4. Currency with public"
+    ],
+    "Trade and external": [
+      "Exports",
+      "Imports",
+      "INR-USD",
+      "1.1 Gold Imports",
+      "1.3 Platinum Imports",
+      "Tourist Arrivals"
+    ],
+    "Mobility and transport": [
+      "Consumption_of_petroleum_products",
+      "Consumption of diesel",
+      "Road freight",
+      "Air cargo",
+      "Railway cargo",
+      "Port Cargo",
+      "Air_passengers",
+      "Total : Passengers handled",
+      "No_of_Mobile_connections"
+    ]
+  },
+  "fixed15": [
+    "Consumer_Durables",
+    "Consumer_Non_Durables",
+    "Two_wheelers_registered",
+    "TW_Auto loans (Crs)",
+    "CMIE_Sentiments",
+    "CMIE_Unemployment",
+    "Petrol prices",
+    "Petrol Consumption",
+    "Cost of Ownership",
+    "Vehicle Purchase Days",
+    "Naukri_Job_Speak_Index",
+    "CPI Food",
+    "PMI_Manf",
+    "Rainfall dev data",
+    "Policy/Shocks(GDP, Demonetization, Covid)"
+  ]
+}

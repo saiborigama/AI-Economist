@@ -1,0 +1,16 @@
+CORE20 RELEASE — DEVELOPMENT VALIDATION
+Python 3.13.5.
+Fresh one-month synthetic forecast completed after ensemble horizon correction.
+Fresh three-month synthetic economic-gate forecast completed with mock logical screening: approved Consumer Sentiment Index; rejected Auto Loan Growth; mixed ensemble promoted.
+Concurrent HTTP tests used mocked forecasting jobs; isolated results/downloads, profile, model labels, attachment extraction and grounding checks passed.
+Frontend JS/JSX syntax checks passed; no live browser render test.
+No live MySQL, Gemini, search or user-data forecast accuracy validation. Actual Activa one-month run initially failed before horizon fix; not rerun on real data.
+Production approval not established.
+
+FINAL CLIENT DASHBOARD UPDATE — ADDITIONAL OFFLINE VALIDATION
+PASS_CLIENT_INTELLIGENCE: factual diagnostics, Core20 rows, grounded fallback, named publications, scenario arithmetic, chart and workbook.
+PASS_INDUSTRY_DASHBOARD: sector proxy, gate reasons, comparable observations, named publications, dashboard, XLSX, dataset-scoped qualification reuse.
+PASS_CORE20: catalog, distinct display labels, logical variants, citation validation, CSV/Word/text, concurrent mock HTTP requests and separate downloads.
+PASS_NAMED_PUBLICATIONS: grounded citation labels, unknown-domain fallback, URL safety, event deduplication.
+All three engine manifest file hashes matched; backend Python syntax compilation passed on the available local test interpreter (not the target Windows environment).
+No target-environment dependency change. Final JSX was not built or rendered in this environment; run npm.cmd run build locally. No new live forecast, live MySQL or Gemini/search tests or runtime benchmark performed.

@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0-pilot",
+  "default_horizon": 3,
+  "maximum_horizon": 12,
+  "minimum_origin_index": 35,
+  "tuning_origins_max": 22,
+  "tuning_origins_min": 6,
+  "evaluation_origins": 8,
+  "predictor_availability_lag_months": 1,
+  "max_predictors": 15,
+  "ridge_alphas": [1, 10, 100, 1000],
+  "elastic_alphas": [0.01, 0.1],
+  "elastic_l1_ratio": 0.5,
+  "xgb_depths": [2, 3],
+  "xgb_estimators": 100,
+  "seed": 42,
+  "threads": 1,
+  "tie_wape_percentage_points": 1e-8,
+  "max_reproducibility_deviation_pct": 5,
+  "python": "3.13.5",
+  "packages": {"numpy":"2.3.5","scipy":"1.17.0","pandas":"2.2.3","scikit-learn":"1.8.0","openpyxl":"3.1.5","threadpoolctl":"3.6.0","statsmodels":"0.14.6","xgboost":"3.1.3"}
+}

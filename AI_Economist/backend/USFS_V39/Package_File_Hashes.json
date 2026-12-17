@@ -1,0 +1,222 @@
+{
+  ".vscode/launch.json": {
+    "sha256": "0de30093c7a8023865332c2e537560f0107e1cca761f6ca70f6170054942424d",
+    "bytes": 224
+  },
+  ".vscode/settings.json": {
+    "sha256": "c0353d9ffc0a46bd51505289f4f4d97ff93afb41577402c5453d52a0c8fdf6f3",
+    "bytes": 127
+  },
+  "Assess_Economic_Logic.bat": {
+    "sha256": "acb3f7f740da563ba755bff752ce9bc0889c8554282a45f45f278e716c9e201c",
+    "bytes": 174
+  },
+  "Checkpoint_Run.py": {
+    "sha256": "a01d58b39512458b8bc19f5abb53c3aabe73b9eafdf87ea17f12e15c3d33c06e",
+    "bytes": 8267
+  },
+  "Compare_Final_Pilots.py": {
+    "sha256": "65461e208ae8dca7676e9a7dca54d42440dc9dbe02f5c0d28806cd1e5c78f27e",
+    "bytes": 2156
+  },
+  "Compare_Independent_Runs.py": {
+    "sha256": "e4f7bc20298205f42670736107949cdf3839b111aa3d98d7c9b824a5f01e1a28",
+    "bytes": 3779
+  },
+  "Compare_Team_Benchmark.py": {
+    "sha256": "4ef74629dfe384b47a3fbcc2897930c1b314a29dfc7267b4d58fe694a4892b50",
+    "bytes": 1162
+  },
+  "Cross_Account_Test_Prompt.txt": {
+    "sha256": "4fc08a8d03e21ba9f1d218722f823ed28c3b2cdfbaf8bb962a5227004b82bd1f",
+    "bytes": 3000
+  },
+  "Economic_Agent_Prompt.txt": {
+    "sha256": "d47a79c291d099c4cdada3d59319c0b92c557f0d9e465bc0fe5905966e5aa2c7",
+    "bytes": 1352
+  },
+  "Economic_Intelligence_Agent.py": {
+    "sha256": "e3a51b399caee919714656be3211b72a1412168efebce8ea27b330240afea0c9",
+    "bytes": 9803
+  },
+  "Economic_Rules.json": {
+    "sha256": "01730a886fdbe8d1f37426ae1315ea7d30c2972f67236766b576b33aeac2fdbf",
+    "bytes": 1409
+  },
+  "Economic_Themes.json": {
+    "sha256": "bff1f7cb5ecc81bf83ed62901f55d366fddc2f4a767985b0bea5e240cad585de",
+    "bytes": 3614
+  },
+  "Engine_Manifest.json": {
+    "sha256": "7cc0392c0e603453d6f6fb354e4fb30c1a75fecc59daae2149c2c1dc5455f638",
+    "bytes": 1079
+  },
+  "Expanded_Config.json": {
+    "sha256": "bd39c4b435d636001ce60a8ae1c868d7d22f7fc5c6a6e6c28e8224b237b74378",
+    "bytes": 1662
+  },
+  "Expanded_Engine_Hashes.json": {
+    "sha256": "c89c96bc18123e71683aa4bf410ee58420d9a4bb1e362e5ac788404643e64b81",
+    "bytes": 1081
+  },
+  "Expanded_Forecast_By_Name.py": {
+    "sha256": "fe0deaeccac0fb6ecb75b40671d587e6b7c4c4e72c6a2b1ba24ffe1114695c80",
+    "bytes": 73242
+  },
+  "Expanded_Model_Catalog.json": {
+    "sha256": "f34d75aaf5eb85861dba8b484c2ebc24b48df41992fcbba1ed06892b42998d13",
+    "bytes": 20365
+  },
+  "Forecast.py": {
+    "sha256": "897eccd173a9bf5eb2b67fb90947139bb0685bd6b03f1b20adb0bc8c522e53cb",
+    "bytes": 3247
+  },
+  "Forecast_By_Name.py": {
+    "sha256": "eee71859d35e1104dde64c8e9eb90d420762ef4c212da223c37b5e3adb61a645",
+    "bytes": 8578
+  },
+  "Future_X_Models.py": {
+    "sha256": "aab9b1a028f140a46722c63c58080e2779b13c3dc3591f612ec3ef8463ed0328",
+    "bytes": 2986
+  },
+  "Historical_X_Validation.py": {
+    "sha256": "41b02038f198abb65f533aeee1721e35683cd9881be5cefa5dcc15c25eb63ed0",
+    "bytes": 7144
+  },
+  "Integrated_X_Gate.py": {
+    "sha256": "8fa710d22e55b4fb114889a90f01a278405f9e382b46f0a844f87e6b971a7c2d",
+    "bytes": 13188
+  },
+  "Lean_Forecast.py": {
+    "sha256": "b918516c634ef8101251f5f18889b458756736a79f6d510344491e535d34b441",
+    "bytes": 4183
+  },
+  "Master_Forecasting_Prompt.txt": {
+    "sha256": "ca2b490599c794386e60ab2bd0a512e95add22d607672a262bee4948eeb4b49a",
+    "bytes": 1700
+  },
+  "Output_Report.py": {
+    "sha256": "c7f8daaf4546952d1c35bb0ce43f1a0436c7076dabae908bfa0a5c334c994c08",
+    "bytes": 12043
+  },
+  "Progressive_Search.py": {
+    "sha256": "584340330af80cd67415054c770e853eb744f719f76ece7b1546d10a4a90a22a",
+    "bytes": 2172
+  },
+  "QA_Framework.json": {
+    "sha256": "d2bfa4e7e3bfb6b9b47441af22bc2545db29afb1e3754f509b3749c71ab748e1",
+    "bytes": 1011
+  },
+  "README.md": {
+    "sha256": "541844e31b8fd1f2ee39d32c495684dbd823c44f45249ed6bb813e60318d14f2",
+    "bytes": 17438
+  },
+  "Run_Audit.bat": {
+    "sha256": "7335248d70e6863aca91431fce03e63db98497898ec3047bfe2a1583034bc253",
+    "bytes": 156
+  },
+  "Run_Baseline.py": {
+    "sha256": "fea5773e3b87b4889f4b00c540d2103552259f128678225a482e82c249f62e39",
+    "bytes": 5399
+  },
+  "Run_Cached_Logic.bat": {
+    "sha256": "5efeab86626fcdf67833d0f30f58f644c3c91ed07945a84f4cd6e434037248d9",
+    "bytes": 196
+  },
+  "Run_Forecast.bat": {
+    "sha256": "8018fec482f151f2b3b1bc701254ba99513a180c92d0d5db4a14fab31b0aa037",
+    "bytes": 160
+  },
+  "Run_Statistical_Only.bat": {
+    "sha256": "fac5a54af8ae87e4fd2e8d74b9c367e6e378c807abbe8f9791ead15b5032be7b",
+    "bytes": 179
+  },
+  "START_HERE.txt": {
+    "sha256": "ce496e74e240542f07bcd0f972428c892718e30fd51769b9493e43485b11cb37",
+    "bytes": 1210
+  },
+  "Test_Gemini.bat": {
+    "sha256": "3f8a31231a2fccb60839b68d348dd745989d055ab084b42685288182ccc28fda",
+    "bytes": 156
+  },
+  "Test_Gemini.py": {
+    "sha256": "2cae3c65a4cebc54e0c499a15b129cd401dc4ea1b532737555e2c8340996dad3",
+    "bytes": 988
+  },
+  "Test_Logic_Offline.py": {
+    "sha256": "7c00a813dc9644ffd4e66fa7f88e5f0ec3053a3612cff5de0091fc32cf4b83da",
+    "bytes": 4140
+  },
+  "Universal_Config.json": {
+    "sha256": "6355b1ecba7df349a2abbf3c88c193a40365f91af0a41b79c46553d734f44bfd",
+    "bytes": 711
+  },
+  "Universal_Forecasting_Engine.py": {
+    "sha256": "8e63b1bdf5c1e8950115cdee63edd163f8140120bbca586b6a1221d944904dd9",
+    "bytes": 22053
+  },
+  "V37_Forecast.py": {
+    "sha256": "b3dd1a794fb3298a2e070f8ba2278068fe2d216c24fd844a960794b7420fcec2",
+    "bytes": 17900
+  },
+  "V38_Forecast.py": {
+    "sha256": "0243a6978865426300168963475fd44a41db05a5f147c796cb8ff6ee15a3eea2",
+    "bytes": 6228
+  },
+  "Verify_Baseline_Package.py": {
+    "sha256": "b9bfb7e1243f98ad2c2fcc558f1e40087183feba3231603d999fd0981473dda2",
+    "bytes": 4021
+  },
+  "benchmarks/Team_Benchmark_TEMPLATE.csv": {
+    "sha256": "4f4bb53b2ab63da3720c52657afbcabb22ba5c9831adb846395831d723d2b43d",
+    "bytes": 52
+  },
+  "metadata/Data_Dictionary.csv": {
+    "sha256": "10382ad820e1737e1edaad6e8171355ad230595fb5be2243c223528afe9b6975",
+    "bytes": 17723
+  },
+  "metadata/Target_Definitions.csv": {
+    "sha256": "6838926dd34b5e035e191f89b831f6b4a423a7ada706a47fe4649820c19e10a5",
+    "bytes": 1112
+  },
+  "requirements.txt": {
+    "sha256": "40bd371467e6564070fef9224ee63a39e676954b210762e6d968eb5b0450752d",
+    "bytes": 133
+  },
+  "requirements_expanded.txt": {
+    "sha256": "d989603ba03668b9e3f162d48fad66750bd9c8ec673a76671eec7dfe3b75648f",
+    "bytes": 52
+  },
+  "setup_windows.ps1": {
+    "sha256": "36f8e2afab2b072081b3a00a01a09a05a23eff73e5b55901808effe7e393a177",
+    "bytes": 1002
+  },
+  "Adaptive_Ensemble.py": {
+    "sha256": "ec213dc794864f24ff98fe920656bb71711b9fd1a8df4d6fd0a2e5a22a151121",
+    "bytes": 20443
+  },
+  "Test_Adaptive_Ensemble.py": {
+    "sha256": "32b3201f08b4d8e0214baa7cfd587f859116595365ff4b79aceb2224033dfd78",
+    "bytes": 2706
+  },
+  "Compare_V39_Results.py": {
+    "sha256": "20d392273d40373f6f3a89fde6593ccd880d7d6aafcaec1ba74e382d1dbb77c0",
+    "bytes": 3086
+  },
+  "V39_Master_Prompt.txt": {
+    "sha256": "4fc08a8d03e21ba9f1d218722f823ed28c3b2cdfbaf8bb962a5227004b82bd1f",
+    "bytes": 3000
+  },
+  "Dataset_Validation.py": {
+    "sha256": "587771ef0090f6b7878374b10ae0f38b415b35e56ecceac9aa3e5795924e2ec1",
+    "bytes": 6660
+  },
+  "Automobile_Model_Profile.json": {
+    "sha256": "b3834c1b80013eb44a6e1e0df76fc6c308c2fd2c2b6855a0d23e36175acf561f",
+    "bytes": 531
+  },
+  "Client_Qualification.py": {
+    "sha256": "1959049c39623dca5b07e70c7f73e68e3f74dd5c61dbe0f55c75f709dd41ea9d",
+    "bytes": 4741
+  }
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "id": "M01",
+    "key": "LAST",
+    "name": "Last Observation Naive",
+    "group": "benchmark",
+    "method": "Repeat latest known Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M02",
+    "key": "SEASONAL",
+    "name": "Seasonal Naive",
+    "group": "benchmark",
+    "method": "Repeat same month prior-year Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M03",
+    "key": "RECENT",
+    "name": "Seasonal Recent Change",
+    "group": "benchmark",
+    "method": "Prior-year Y plus median of latest six annual Y changes.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M04",
+    "key": "MA",
+    "name": "Moving Average",
+    "group": "benchmark",
+    "method": "Mean of latest three observed Y values.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M05",
+    "key": "DRIFT",
+    "name": "Drift Model",
+    "group": "benchmark",
+    "method": "Last Y plus h times slope from first to last Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M06",
+    "key": "AR",
+    "name": "Autoregression",
+    "group": "time_series",
+    "method": "AR(2) with constant.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M07",
+    "key": "MA1",
+    "name": "Moving Average Error Model",
+    "group": "time_series",
+    "method": "ARIMA(0,0,1) with constant; distinct from moving-average benchmark.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M08",
+    "key": "ARMA",
+    "name": "ARMA",
+    "group": "time_series",
+    "method": "ARIMA(1,0,1) on levels, stationary/invertible fit.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M09",
+    "key": "ARIMA",
+    "name": "ARIMA",
+    "group": "time_series",
+    "method": "ARIMA(1,1,1).",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M10",
+    "key": "SARIMA",
+    "name": "SARIMA",
+    "group": "time_series",
+    "method": "SARIMA(0,1,1)(0,1,1,12).",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M11",
+    "key": "SES",
+    "name": "Simple Exponential Smoothing",
+    "group": "time_series",
+    "method": "Optimized level-only exponential smoothing.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M12",
+    "key": "HOLT",
+    "name": "Holt Linear Trend",
+    "group": "time_series",
+    "method": "Additive trend, no seasonality.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M13",
+    "key": "DAMPED",
+    "name": "Damped Trend",
+    "group": "time_series",
+    "method": "Damped additive trend.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M14",
+    "key": "HWA",
+    "name": "Holt-Winters Additive",
+    "group": "time_series",
+    "method": "Additive trend and annual additive seasonality.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M15",
+    "key": "HWM",
+    "name": "Holt-Winters Multiplicative",
+    "group": "time_series",
+    "method": "Additive trend and multiplicative annual seasonality; positive Y only.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M16",
+    "key": "ETS",
+    "name": "ETS",
+    "group": "time_series",
+    "method": "ETS(A,A,A) state-space model; annual seasonality.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M17",
+    "key": "THETA",
+    "name": "Theta Model",
+    "group": "time_series",
+    "method": "Theta model with period 12.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M18",
+    "key": "STRUCTURAL",
+    "name": "Structural Time Series",
+    "group": "time_series",
+    "method": "Local linear trend plus stochastic seasonal component.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M19",
+    "key": "BSTS",
+    "name": "Bayesian Structural Time Series",
+    "group": "time_series",
+    "method": "Genuine Bayesian model deferred: inference, priors and runtime lock not approved.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M20",
+    "key": "OLS",
+    "name": "Multiple Linear Regression",
+    "group": "econometric",
+    "method": "Direct level OLS with prior-year target sales and up to 2 observed delayed X levels; minimum observations per parameter and rank gates.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M21",
+    "key": "DLM",
+    "name": "Distributed Lag Model",
+    "group": "econometric",
+    "method": "OLS on lagged available X levels and lags, no lagged Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M22",
+    "key": "ARDL",
+    "name": "Autoregressive Distributed Lag",
+    "group": "econometric",
+    "method": "ARDL(1,1), up to two delayed X. Default delay = horizon + publication lag, so all X known at origin; optional PROJECTED uses 1-month availability lag and seasonal X projections. Bounds test advisory when integration orders supported.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M23",
+    "key": "NARDL",
+    "name": "Nonlinear ARDL",
+    "group": "econometric",
+    "method": "ARDL(1,1) on cumulative positive/negative changes of one delayed X; same known-only default as ARDL; conventional bounds inference not claimed.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M24",
+    "key": "ECM",
+    "name": "Error Correction Model",
+    "group": "econometric",
+    "method": "One X; Engle-Granger cointegration plus short-run delta model; require I(1) evidence and negative adjustment coefficient.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M25",
+    "key": "ARIMAX",
+    "name": "ARIMAX",
+    "group": "econometric",
+    "method": "ARIMA(1,1,0) with one delayed X; train-only X projection.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M26",
+    "key": "SARIMAX",
+    "name": "SARIMAX",
+    "group": "econometric",
+    "method": "SARIMA(0,1,1)(0,1,1,12) with one delayed X.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M27",
+    "key": "VAR",
+    "name": "Vector Autoregression",
+    "group": "econometric",
+    "method": "VAR(1) on first differences of Y and one delayed X; jointly forecasts both.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M28",
+    "key": "VARX",
+    "name": "VAR with Exogenous Variables",
+    "group": "econometric",
+    "method": "VAR(1) on changes of Y and first delayed X with second delayed X change as exogenous.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M29",
+    "key": "VECM",
+    "name": "Vector Error Correction Model",
+    "group": "econometric",
+    "method": "Bivariate VECM, rank 1 only if I(1) and cointegration diagnostics support.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M30",
+    "key": "DFM",
+    "name": "Dynamic Factor Model",
+    "group": "econometric",
+    "method": "One latent factor, factor AR(1), standardized changes of Y and up to 2 delayed X.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M31",
+    "key": "PCR",
+    "name": "Principal Component Regression",
+    "group": "econometric",
+    "method": "Direct annual-unit-change regression, 3 train-only principal components.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M32",
+    "key": "PLS",
+    "name": "Partial Least Squares Regression",
+    "group": "econometric",
+    "method": "Direct annual-unit-change regression, 2 latent components.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M33",
+    "key": "QUANTILE",
+    "name": "Quantile Regression",
+    "group": "econometric",
+    "method": "Direct conditional median regression with sklearn QuantileRegressor; L1 penalty on standardized coefficients.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M34",
+    "key": "RIDGE_PROJECTED",
+    "name": "Ridge with Projected Future X",
+    "group": "ridge",
+    "method": "Contemporaneous Y on delayed X plus calendar; project unavailable X using prior-year plus median recent annual change.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M35",
+    "key": "RIDGE_LOG",
+    "name": "Log-sales Ridge",
+    "group": "ridge",
+    "method": "Direct log1p sales target, invert with expm1.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M36",
+    "key": "RIDGE_DIRECT",
+    "name": "Direct Horizon-specific Ridge",
+    "group": "ridge",
+    "method": "Separate Ridge model per horizon on level Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M37",
+    "key": "RIDGE_ANNUAL",
+    "name": "Annual Unit-change Ridge",
+    "group": "ridge",
+    "method": "Separate direct model on absolute annual change in Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M38",
+    "key": "RIDGE_YOYLOG",
+    "name": "Annual Log-growth Ridge",
+    "group": "ridge",
+    "method": "Separate direct model on log(Y[t]/Y[t-12]); strictly positive Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M39",
+    "key": "RIDGE_BLEND",
+    "name": "Blended Ridge Forecasting",
+    "group": "ridge",
+    "method": "Equal-weight direct annual-unit-change Ridge with X and direct annual-log-growth Ridge using Y/calendar only.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M40",
+    "key": "RIDGE_REC",
+    "name": "Recursive Ridge",
+    "group": "ridge",
+    "method": "One-month log1p Ridge with delayed X and lagged Y; forecast recursively with training-only X projections.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M41",
+    "key": "LASSO",
+    "name": "LASSO Regression",
+    "group": "ridge",
+    "method": "Direct annual-unit-change model; scale target and features inside fold.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M42",
+    "key": "ELASTIC",
+    "name": "Elastic Net Regression",
+    "group": "ridge",
+    "method": "Direct annual-unit-change model; scale target and features inside fold.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M43",
+    "key": "CLASSICAL_A",
+    "name": "Classical Additive Decomposition",
+    "group": "decomposition",
+    "method": "Additive decomposition plus Holt on deseasonalized Y, add repeating seasonal factors.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M44",
+    "key": "CLASSICAL_M",
+    "name": "Classical Multiplicative Decomposition",
+    "group": "decomposition",
+    "method": "Multiplicative decomposition plus Holt on deseasonalized Y, multiply seasonal factors; positive Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M45",
+    "key": "STL_ETS",
+    "name": "STL + ETS",
+    "group": "decomposition",
+    "method": "Robust STL(12), nonseasonal ETS(A,A,N) forecast of seasonally adjusted Y, then repeat seasonal factors.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M46",
+    "key": "STL_ARIMA",
+    "name": "STL + ARIMA",
+    "group": "decomposition",
+    "method": "Robust STL(12), ARIMA(1,1,0) forecast of adjusted Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M47",
+    "key": "STL_RIDGE",
+    "name": "STL + Ridge",
+    "group": "decomposition",
+    "method": "Robust STL(12), Ridge AR(3) for adjusted Y; add seasonal component.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M48",
+    "key": "STL_XGB",
+    "name": "STL + XGBoost",
+    "group": "decomposition",
+    "method": "Robust STL(12), XGBoost AR(3) on adjusted Y.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M49",
+    "key": "HARMONIC",
+    "name": "Dynamic Harmonic Regression",
+    "group": "decomposition",
+    "method": "Trend and two Fourier harmonics with AR(1) errors.",
+    "mode": "IMPLEMENTED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M50",
+    "key": "PROPHET",
+    "name": "Prophet",
+    "group": "decomposition",
+    "method": "Prophet yearly-seasonal design deferred until exact dependency and implementation are locked.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": "prophet"
+  },
+  {
+    "id": "M51",
+    "key": "TREE",
+    "name": "Decision Tree Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; depth 2, min leaf 5.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M52",
+    "key": "RF",
+    "name": "Random Forest Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; 100 trees, depth 3, leaf 5.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M53",
+    "key": "EXTRATREES",
+    "name": "Extra Trees Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; 100 trees, depth 3, leaf 5.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M54",
+    "key": "GB",
+    "name": "Gradient Boosting Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; 60 estimators, depth 2, rate 0.05.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M55",
+    "key": "XGB",
+    "name": "XGBoost",
+    "group": "machine_learning",
+    "method": "Direct annual change; depth 2, 100 trees, seed 42.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M56",
+    "key": "LGB",
+    "name": "LightGBM",
+    "group": "machine_learning",
+    "method": "Optional direct annual change; deterministic CPU, depth 2, 60 trees.",
+    "mode": "OPTIONAL",
+    "uses_x": true,
+    "optional_package": "lightgbm"
+  },
+  {
+    "id": "M57",
+    "key": "CAT",
+    "name": "CatBoost",
+    "group": "machine_learning",
+    "method": "Optional direct annual change; depth 2, 60 iterations, single thread.",
+    "mode": "OPTIONAL",
+    "uses_x": true,
+    "optional_package": "catboost"
+  },
+  {
+    "id": "M58",
+    "key": "SVR",
+    "name": "Support Vector Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; RBF kernel, standardized target and features.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M59",
+    "key": "KNN",
+    "name": "K-Nearest Neighbours Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; standardized features, five neighbours.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M60",
+    "key": "GP",
+    "name": "Gaussian Process Regression",
+    "group": "machine_learning",
+    "method": "Direct annual change; fixed RBF plus white noise; no optimizer.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M61",
+    "key": "ANN",
+    "name": "Artificial Neural Network",
+    "group": "deep_learning",
+    "method": "Deferred until adequate long or pooled history and locked architecture.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M62",
+    "key": "LSTM",
+    "name": "LSTM",
+    "group": "deep_learning",
+    "method": "Deferred until adequate long or pooled history and locked architecture.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M63",
+    "key": "GRU",
+    "name": "GRU",
+    "group": "deep_learning",
+    "method": "Deferred until adequate long or pooled history and locked architecture.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M64",
+    "key": "TCN",
+    "name": "Temporal Convolutional Network",
+    "group": "deep_learning",
+    "method": "Deferred until adequate long or pooled history and locked architecture.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M65",
+    "key": "NBEATS",
+    "name": "N-BEATS",
+    "group": "deep_learning",
+    "method": "Deferred until adequate long or pooled history and locked architecture.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M66",
+    "key": "TFT",
+    "name": "Temporal Fusion Transformer",
+    "group": "deep_learning",
+    "method": "Deferred until adequate long or pooled history and locked architecture.",
+    "mode": "DEFERRED",
+    "uses_x": false,
+    "optional_package": null
+  },
+  {
+    "id": "M67",
+    "key": "ARIMA_RIDGE",
+    "name": "ARIMA + Ridge",
+    "group": "ensemble",
+    "method": "Equal-weight ARIMA and direct annual-change Ridge.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M68",
+    "key": "ARIMA_XGB",
+    "name": "ARIMA + XGBoost",
+    "group": "ensemble",
+    "method": "Equal-weight ARIMA and direct annual-change XGBoost.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M69",
+    "key": "ETS_RIDGE",
+    "name": "ETS + Ridge",
+    "group": "ensemble",
+    "method": "Equal-weight ETS and direct annual-change Ridge.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M70",
+    "key": "SARIMA_ML",
+    "name": "SARIMA + Machine Learning",
+    "group": "ensemble",
+    "method": "Equal-weight SARIMA and direct annual-change Random Forest.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M71",
+    "key": "EQUAL",
+    "name": "Equal-weight Ensemble",
+    "group": "ensemble",
+    "method": "Equal weights: seasonal naive, annual-change Ridge, ETS.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M72",
+    "key": "WEIGHTED",
+    "name": "Validation-weighted Ensemble",
+    "group": "ensemble",
+    "method": "Inverse WAPE weights estimated only on three earlier inner origins, then component forecasts.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M73",
+    "key": "STACK",
+    "name": "Stacking Ensemble",
+    "group": "ensemble",
+    "method": "Nonnegative least squares weights from three earlier inner origins, normalize; same components as equal ensemble.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M74",
+    "key": "RIDGE_FUTURE_X",
+    "name": "Direct Ridge with forecasted same-month X",
+    "group": "future_x_direct",
+    "method": "X-only inner rolling contest; horizon-specific annual-change Ridge; same common X set.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  },
+  {
+    "id": "M75",
+    "key": "ETS_FUTURE_X",
+    "name": "ETS + same-month future-X Ridge",
+    "group": "future_x_ensemble",
+    "method": "Equal-weight ETS and direct future-X Ridge.",
+    "mode": "IMPLEMENTED",
+    "uses_x": true,
+    "optional_package": null
+  }
+]
